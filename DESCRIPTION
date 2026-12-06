@@ -1,0 +1,20 @@
+Package: peerPAF
+Type: Package
+Title: Individual Contributions and Their Reliability From Round-Robin Peer Ratings
+Version: 0.2.0
+Authors@R: person("Indriani H.", "Ismail", email = "indriani@example.com", role = c("aut", "cre"))
+Description: Converts a group project score into individual scores using
+    within-team peer ratings of contribution. Besides the classic WebPA
+    factor, it fits a round-robin (social relations) model within each team
+    that separates rater leniency from target contribution, gives a standard
+    error and confidence interval for every peer assessment factor, and
+    shrinks each factor toward 1 by its empirical Bayes reliability so that
+    group scores are adjusted only as far as the peer ratings support.
+    Variance components of the peer ratings (contribution, leniency,
+    relationship, criterion error), a halo index and a D-study for team
+    size and number of criteria are also provided.
+License: GPL (>= 3)
+Encoding: UTF-8
+Depends: R (>= 4.0.0)
+Imports: stats
+RoxygenNote: 7.3.2
